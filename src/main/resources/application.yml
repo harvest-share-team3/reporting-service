@@ -12,7 +12,7 @@ spring:
 
 delivery:
   service:
-    url: ${DELIVERY_SERVICE_URL:http://localhost:9003}
+    url: ${DELIVERY_SERVICE_URL:http://localhost:9005}
 
 management:
   endpoints:
